@@ -71,13 +71,15 @@ h2{font-size:54px;line-height:1.15;font-weight:800;text-wrap:balance;padding-lef
 .g:nth-child(2){right:33.333%}
 .g:nth-child(3){right:66.666%;border-radius:24px 0 0 24px}
 .g b{font-size:40px;font-weight:800;color:var(--blue)}
-.g div{opacity:0;transition:opacity .35s;margin-top:34px}
-.g h3{font-size:58px;font-weight:800;line-height:1.1}
+.g div{opacity:0;transition:opacity .35s;margin-top:22px}
+.g h3{font-size:46px;font-weight:800;line-height:1.1}
 .g p{font-size:33px;margin-top:10px;line-height:1.35}
 .g .opt{font-size:27px;color:var(--muted);margin-top:26px}
 .one{position:absolute;inset:110px 0 0;display:grid;place-content:center;text-align:center;transition:opacity .3s;pointer-events:none}
 .one h3{font-size:92px;font-weight:800;line-height:1.1}
 .one p{font-size:36px;margin-top:12px;color:var(--muted)}
+.g .or{font-size:30px;font-weight:700;color:var(--blue);margin:16px 0}
+.g h3{white-space:nowrap}
 .split .g{width:32%;border-radius:24px}
 .split .g:nth-child(2){right:34%}.split .g:nth-child(3){right:68%}
 .split .g div{opacity:1;transition-delay:.35s}.split .one{opacity:0}
@@ -258,13 +260,13 @@ h2{font-size:54px;line-height:1.15;font-weight:800;text-wrap:balance;padding-lef
 </section>
 
 <section class="screen" id="s1" data-steps="1">
-  <h2>מהשנה הבאה: לכל שכבה מסכת קבועה</h2>
-  <div class="years"><button class="pill" data-y="0">השנה</button><button class="pill" data-y="1">בשנים הבאות</button></div>
+  <h2>מה לומדים בכיתות ז–ט?</h2>
+  <div class="years"><button class="pill" data-y="0">השנה בפרחי אהרון</button><button class="pill" data-y="1">לפי תוכנית הלימודים</button></div>
   <div class="grades" id="grades">
-    <section class="g"><b>כיתה ז</b><div><h3>קידושין</h3><p>פרק ראשון<br>כט ע״א – לג ע״א</p><p class="opt">רשות: סוגיית תפילין, מנחות<br>(טבת–שבט)</p></div></section>
-    <section class="g"><b>כיתה ח</b><div><h3>בבא קמא</h3><p>פרק שלישי, ״המניח״<br>כז ע״א – ל ע״ב<br>לב ע״א – לג ע״א</p><p class="opt">רשות: סוגיית חנוכה, שבת<br>(כסלו)</p></div></section>
-    <section class="g"><b>כיתה ט</b><div><h3>בבא מציעא</h3><p>פרק שישי, ״השוכר את האומנין״<br>עה ע״ב – פג ע״א</p><p class="opt">רשות: סוגיות ממסכת מגילה<br>(לפני פורים)</p></div></section>
-    <div class="one"><h3>פרק ״המניח״</h3><p>בבא קמא, פרק שלישי. כל השכבות יחד, בפעם האחרונה</p></div>
+    <section class="g"><b>כיתה ז</b><div><h3>בבא קמא</h3><p>פרק ״המניח״</p><p class="or">או</p><h3>חנוכה ותפילין</h3><p>שבת כא ע״א – כג ע״ב<br>מנחות לד ע״א – לז ע״ב</p></div></section>
+    <section class="g"><b>כיתה ח</b><div><h3>קידושין</h3><p>כט ע״א – לד ע״ב<br>מ ע״ב (משנה) – מא ע״א</p><p class="opt">מבחן מפמ״ר: כט ע״א – לג ע״ב.<br>בתשפ״ז גם שאלות מפרק ״המניח״</p></div></section>
+    <section class="g"><b>כיתה ט</b><div><h3>מסכת הבגרות</h3><p>יחד עם כל הישיבה</p><p class="or">או</p><h3>בבא מציעא</h3><p>פרק ״השוכר את האומנין״</p></div></section>
+    <div class="one"><h3>פרק ״המניח״</h3><p>בבא קמא, פרק שלישי. כל השכבות לומדות יחד</p></div>
   </div>
 </section>
 
@@ -352,9 +354,9 @@ h2{font-size:54px;line-height:1.15;font-weight:800;text-wrap:balance;padding-lef
 </section>
 
 <section class="screen" id="s5c" data-steps="3">
-  <h2>תפקיד הרכז: לוודא ששלושתם עולים בכל שכבה</h2>
-  <p class="sub">היחס בין המטרות משתנה, אבל הרמה של כל אחת עולה משנה לשנה</p>
-  <div class="spiral"><b></b><b class="gr">ז</b><b class="gr">ח</b><b class="gr">ט</b><b class="gr">י</b><b class="gr">י״א</b><b class="gr">י״ב</b><b class="rl k">ידע</b><div class="kb"><span>כ־4 דפים<small>קידושין</small></span><i class="" style="height:34px"></i></div><div class="kb"><span>כ־5 דפים<small>בבא קמא</small></span><i class="" style="height:46px"></i></div><div class="kb"><span>כ־8 דפים<small>בבא מציעא</small></span><i class="" style="height:68px"></i></div><div class="kb"><span>11 דפים<small>הגשר לבגרות</small></span><i class="" style="height:93px"></i></div><div class="kb"><span>16 דף<small>וסוגיות</small></span><i class="" style="height:135px"></i></div><div class="kb"><span>16 דף<small>וסוגיות</small></span><i class="" style="height:135px"></i></div><b class="rl s step" data-at="1">מיומנויות</b><p class="cell s step" data-at="1">קורא ומפסק, מזהה שאלה ותשובה</p><p class="cell s step" data-at="1">ממלא תרשים של סוגיה</p><p class="cell s step" data-at="1">בונה מהלך לבד, עם רש״י</p><p class="cell s step" data-at="1">מתמודד עם קטע לא מוכר</p><p class="cell s step" data-at="1">לומד ומסכם סוגיה לבד</p><p class="cell s step" data-at="1">שולט בחומר, וחוזר עליו לבד</p><b class="rl h step" data-at="2">חיבור</b><p class="cell h step" data-at="2">סקרנות, חוויה ראשונה</p><p class="cell h step" data-at="2">עמדה אישית</p><p class="cell h step" data-at="2">דיון מנומק מהגמרא</p><p class="cell h step" data-at="2">חברותא קבועה, אחריות</p><p class="cell h step" data-at="2">בוחר להעמיק</p><p class="cell h step" data-at="2">הגמרא היא שלו</p></div>
+  <h2>תפקיד הרכז: לוודא עלייה בכל שכבה</h2>
+  <p class="sub">מספר הדפים תלוי במסכת. המיומנות, העצמאות והחיבור צריכים לעלות בכל שנה</p>
+  <div class="spiral"><b></b><b class="gr">ז</b><b class="gr">ח</b><b class="gr">ט</b><b class="gr">י</b><b class="gr">י״א</b><b class="gr">י״ב</b><b class="rl k">ידע</b><div class="kb"><span>7–10 דפים<small>חנוכה ותפילין / המניח</small></span><i class="" style="height:72px"></i></div><div class="kb"><span>כ־6 דפים<small>קידושין</small></span><i class="" style="height:51px"></i></div><div class="kb"><span>כ־8 דפים<small>השוכר / מסכת הבגרות</small></span><i class="" style="height:68px"></i></div><div class="kb"><span>11 דפים<small>הגשר לבגרות</small></span><i class="" style="height:93px"></i></div><div class="kb"><span>16 דף<small>וסוגיות</small></span><i class="" style="height:135px"></i></div><div class="kb"><span>16 דף<small>וסוגיות</small></span><i class="" style="height:135px"></i></div><b class="rl s step" data-at="1">מיומנויות</b><p class="cell s step" data-at="1">קורא ומפסק, מזהה שאלה ותשובה</p><p class="cell s step" data-at="1">ממלא תרשים של סוגיה</p><p class="cell s step" data-at="1">בונה מהלך לבד, עם רש״י</p><p class="cell s step" data-at="1">מתמודד עם קטע לא מוכר</p><p class="cell s step" data-at="1">לומד ומסכם סוגיה לבד</p><p class="cell s step" data-at="1">שולט בחומר, וחוזר עליו לבד</p><b class="rl h step" data-at="2">חיבור</b><p class="cell h step" data-at="2">סקרנות, חוויה ראשונה</p><p class="cell h step" data-at="2">עמדה אישית</p><p class="cell h step" data-at="2">דיון מנומק מהגמרא</p><p class="cell h step" data-at="2">חברותא קבועה, אחריות</p><p class="cell h step" data-at="2">בוחר להעמיק</p><p class="cell h step" data-at="2">הגמרא היא שלו</p></div>
   <div class="coord step" data-at="3"><p><b>יעד לכל שכבה</b>דפים, מיומנויות ופעילויות חיבור</p><p><b>מעקב חודשי</b>עד איזה דף, כמה קטעים לא מוכרים, איזו חוויה</p><p><b>שלוש תחנות בדיקה</b>מפמ״ר בסוף ח, מבחן בסוף י, בגרות בי״א–י״ב</p></div>
 </section>
 
