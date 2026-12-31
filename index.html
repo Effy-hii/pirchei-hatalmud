@@ -65,8 +65,8 @@ h2{font-size:54px;line-height:1.15;font-weight:800;text-wrap:balance;padding-lef
 .years{display:flex;gap:10px;margin-top:26px}
 .pill{font-size:27px;font-weight:700;padding:10px 28px;border-radius:12px;border:2px solid var(--line);background:var(--soft)}
 .pill[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.grades{position:relative;flex:1;margin-top:30px}
-.g{position:absolute;top:0;bottom:0;width:33.334%;background:var(--know-bg);padding:32px 36px;transition:width .6s cubic-bezier(.2,.8,.2,1),right .6s cubic-bezier(.2,.8,.2,1),border-radius .6s}
+.grades{position:relative;flex:1;margin-top:18px}
+.g{position:absolute;top:0;bottom:0;width:33.334%;background:var(--know-bg);padding:22px 36px;transition:width .6s cubic-bezier(.2,.8,.2,1),right .6s cubic-bezier(.2,.8,.2,1),border-radius .6s}
 .g:nth-child(1){right:0;border-radius:0 24px 24px 0}
 .g:nth-child(2){right:33.333%}
 .g:nth-child(3){right:66.666%;border-radius:24px 0 0 24px}
@@ -78,8 +78,10 @@ h2{font-size:54px;line-height:1.15;font-weight:800;text-wrap:balance;padding-lef
 .one{position:absolute;inset:110px 0 0;display:grid;place-content:center;text-align:center;transition:opacity .3s;pointer-events:none}
 .one h3{font-size:92px;font-weight:800;line-height:1.1}
 .one p{font-size:36px;margin-top:12px;color:var(--muted)}
-.g .exam{font-size:33px;font-weight:800;margin-top:22px;padding-top:18px;border-top:2px solid var(--line)}
+.g .exam{font-size:33px;font-weight:800;margin-top:14px;padding-top:8px;border-top:2px solid var(--line)}
 .g .t{font-size:inherit;color:inherit}
+.g .from{font-size:28px;margin-top:2px;line-height:1.25}
+.g .exam~.or{margin:0}.g .exam~p{margin-top:4px}.g .exam~.opt{margin-top:8px}
 .g .or{font-size:30px;font-weight:700;color:var(--blue);margin:8px 0}
 .g h3{white-space:nowrap}
 .split .g{width:32%;border-radius:24px}
@@ -266,7 +268,7 @@ h2{font-size:54px;line-height:1.15;font-weight:800;text-wrap:balance;padding-lef
   <div class="years"><button class="pill" data-y="0">השנה בפרחי אהרון</button><button class="pill" data-y="1">לפי תוכנית הלימודים</button></div>
   <div class="grades" id="grades">
     <section class="g"><b>כיתה ז</b><div><h3>בבא קמא</h3><p>פרק ״המניח״</p><p class="or">או</p><h3>חנוכה ותפילין</h3><p>שבת כא ע״א – כג ע״ב<br>מנחות לד ע״א – לז ע״ב</p></div></section>
-    <section class="g"><b>כיתה ח</b><div><h3>קידושין</h3><p>כט ע״א – לד ע״ב<br>מ ע״ב (משנה) – מא ע״א</p><p class="exam">מבחן המפמ״ר בתשפ״ז</p><p><b class="t">קידושין</b> כט ע״א – לג ע״ב</p><p class="or">או</p><p><b class="t">״המניח״</b> כז ע״א – ל ע״ב</p><p class="opt">מתשפ״ח: קידושין בלבד</p></div></section>
+    <section class="g"><b>כיתה ח</b><div><h3>קידושין</h3><p>כט ע״א – לד ע״ב<br>מ ע״ב (משנה) – מא ע״א</p><p class="exam">מבחן המפמ״ר בתשפ״ז</p><p><b class="t">קידושין</b> כט ע״א – לג ע״ב</p><p class="or">או</p><p><b class="t">״המניח״</b> כז ע״א – ל ע״ב</p><p class="from">מ״משנה. המניח את הכד״<br>עד ״משום דמשרקי״</p><p class="opt">מתשפ״ח: קידושין בלבד</p></div></section>
     <section class="g"><b>כיתה ט</b><div><h3>מסכת הבגרות</h3><p>יחד עם כל הישיבה</p><p class="or">או</p><h3>בבא מציעא</h3><p>פרק ״השוכר את האומנין״</p></div></section>
     <div class="one"><h3>פרק ״המניח״</h3><p>בבא קמא, פרק שלישי. כל השכבות לומדות יחד</p></div>
   </div>
